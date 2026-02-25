@@ -574,12 +574,41 @@ export default function App() {
                     onBlur={handleBlur}
                     className={getInputClassName('industry')}
                   >
-                    <option value="">Please Select</option>
-                    <option value="Information Technology">Information Technology</option>
-                    <option value="Finance & Banking">Finance & Banking</option>
+                    <option value="">Select Industry(s)</option>
+                    <option value="Agriculture, Dairy, Agro Based Industries, Fishing, Forestry">Agriculture, Dairy, Agro Based Industries, Fishing, Forestry</option>
+                    <option value="BPOs, KPOs, LPOs, ITES, Transcription">BPOs, KPOs, LPOs, ITES, Transcription</option>
+                    <option value="Banking, Financial Services & Insurance">Banking, Financial Services & Insurance</option>
+                    <option value="Cement, Building Materials & Construction Equipment">Cement, Building Materials & Construction Equipment</option>
+                    <option value="Chemicals, Paints & Fertilizers">Chemicals, Paints & Fertilizers</option>
+                    <option value="Construction, Interiors & Real Estate Services">Construction, Interiors & Real Estate Services</option>
+                    <option value="Consultancy Services">Consultancy Services</option>
+                    <option value="Consumer Goods - Durables">Consumer Goods - Durables</option>
+                    <option value="Consumer Goods - FMCG">Consumer Goods - FMCG</option>
+                    <option value="Defence, Law Enforcement">Defence, Law Enforcement</option>
+                    <option value="Distributors, Wholesale">Distributors, Wholesale</option>
+                    <option value="Education, Training Institutes & Academic Research">Education, Training Institutes & Academic Research</option>
+                    <option value="Exporters, Importers">Exporters, Importers</option>
                     <option value="Healthcare">Healthcare</option>
-                    <option value="Manufacturing">Manufacturing</option>
-                    <option value="Retail">Retail</option>
+                    <option value="Healthcare Services">Healthcare Services</option>
+                    <option value="Heavy Machinery/Capital Goods & Industrial Supplies">Heavy Machinery/Capital Goods & Industrial Supplies</option>
+                    <option value="Hospitality & Tourism">Hospitality & Tourism</option>
+                    <option value="Infrastructure Development (Airports, Ports, SEZs, Roads, Rail etc)">Infrastructure Development (Airports, Ports, SEZs, Roads, Rail etc)</option>
+                    <option value="Legal/Law">Legal/Law</option>
+                    <option value="Media, Entertainment, Advertising & Related Services">Media, Entertainment, Advertising & Related Services</option>
+                    <option value="Mining, Minerals, Metals">Mining, Minerals, Metals</option>
+                    <option value="NGOs, Development Agencies">NGOs, Development Agencies</option>
+                    <option value="Oil, Gas & Power">Oil, Gas & Power</option>
+                    <option value="Other Manufacturing/Production">Other Manufacturing/Production</option>
+                    <option value="Other Services">Other Services</option>
+                    <option value="Packaging">Packaging</option>
+                    <option value="Retail, Shops, Malls">Retail, Shops, Malls</option>
+                    <option value="Technology - IT, Telecom, Semiconductors">Technology - IT, Telecom, Semiconductors</option>
+                    <option value="Textiles, Fashion, Accessories Manufacturing">Textiles, Fashion, Accessories Manufacturing</option>
+                    <option value="Transportation Equipment">Transportation Equipment</option>
+                    <option value="Transportation Services">Transportation Services</option>
+                    <option value="Travel Services">Travel Services</option>
+                    <option value="Utilities">Utilities</option>
+                    <option value="Other">Other</option>
                   </select>
                   {errors.industry && touched.industry && (
                     <p className="text-red-500 text-xs mt-1">{errors.industry}</p>
